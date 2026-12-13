@@ -10,8 +10,6 @@ mkdirSync(outDir, { recursive: true });
 const pages = [
   { name: "shipyard",  url: "https://shipyard-v1.vercel.app/" },
   { name: "draftroom", url: "https://fwr3d.github.io/draftroom" },
-  { name: "pennywise", url: "https://pennywise-v1.vercel.app" },
-  { name: "atlas",     url: "https://atlas-sooty-psi.vercel.app" },
 ];
 
 const browser = await chromium.launch();
