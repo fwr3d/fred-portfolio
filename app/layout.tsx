@@ -16,12 +16,12 @@ const serif = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: "Federico Barrera — Software Engineer",
+  title: "Federico Barrera — Computer Science at Purdue",
   description:
-    "Federico Barrera is a Purdue computer science student and part-time intern at Huroca, building web apps, simulations, and data tools.",
+    "Federico Barrera is a Purdue computer science student and part-time intern at Huroca, looking for internships.",
   openGraph: {
-    title: "Federico Barrera — Software Engineer",
-    description: "Web apps, simulations, and data tools by Federico Barrera.",
+    title: "Federico Barrera — Computer Science at Purdue",
+    description: "Purdue computer science student looking for internships.",
     type: "website",
   },
 };
